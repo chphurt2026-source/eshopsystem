@@ -1,0 +1,13 @@
+@media (max-width:900px){
+  .detail,.two-col{grid-template-columns:1fr}
+  .hero{padding:44px 20px}
+  .hero h1{font-size:1.7rem}
+}
+@media (max-width:600px){
+  .nav-inner{gap:10px}
+  .nav-search{order:3;flex-basis:100%}
+  .grid{grid-template-columns:repeat(2,1fr);gap:12px}
+  .card img{height:140px}
+  .form-box{padding:18px}
+  th,td{padding:8px}
+}
